@@ -27,4 +27,5 @@ Creado: 17 nov 2026 (America/Mexico_City).
 | Qué | Dónde |
 |---|---|
 | Contexto y estado de Blitz | `contexto/` |
+| Cerebro de ads (lo general de ads de fuentes externas) | `contexto/ads/README.md` |
 | Dropshipping (RITMO, NOIRA, Kasu) | repo `Btpa34/Drop` (no aquí) |
