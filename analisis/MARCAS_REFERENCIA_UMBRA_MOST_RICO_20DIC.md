@@ -39,15 +39,15 @@ Etiquetas: **HECHO** · **ESTIMACIÓN** · **FALTA DATO**. Las cifras de Trendtr
 - **HECHO** Drops con nombre y cultura MX (San Judas Tadeo, colab con Florence), "Edición limitada, sin restock", "full set" (la gorra trae accesorios) y **tarjeta de autenticidad con chip** en cada gorra.
 - **HECHO** Página de drop cerrada ("THE LAST DROP YEAR 🔒") con correo de acceso anticipado. Corren anuncios que mandan al perfil de IG.
 - **HECHO** Hoy casi todo es descuento: 3x2, 25–50% off, mystery box de 8 y 10 gorras al 50%, combos.
-- **HECHO** (Trendtrack) Tráfico de 17.4k en sep a 1.0k en nov. **ESTIMACIÓN** Pueden ser muchas cosas, pero es la marca que más descuenta y la que más cae. Sus reseñas los comparan con Dandy y Barbas por "calidad-precio": compiten por precio, no por identidad.
+- **HECHO** (Trendtrack) Tráfico de 17.4k en sep a 1.0k en nov; ventas estimadas ~US$15k/mes y 272 piezas. Bayron (20 dic): "ya está en las últimas pero venden muchísimo". Sus reseñas los comparan con Dandy y Barbas por "calidad-precio": compiten por precio, no por identidad. **ESTIMACIÓN** El descuento les da volumen ahora, pero no se ve que construya marca que dure.
 
 ---
 
 ## 3. Qué tomar para BLITZ (sin romper "identidad, no oferta")
 
-1. **No apagar lo que vende (MOST!).** Ellos dejan los mismos anuncios meses. Cuadra con lo que encontramos en BLITZ: el winner1 se apagó vendiendo y nunca se relanzó el mismo post (ver `POR_QUE_LOS_WINNERS_NO_REVIVEN_20DIC.md`). Regla: un ganador se queda prendido hasta que la data diga que se cansó.
-2. **Drop con tema y nombres (MOST!, UMBRA, RICOHATS).** La playera del 15 ene como drop con nombre y mundo propio ("Nothing stays forever", el lobo, los rostros del cambio), no como "playera nueva". Nombrar las piezas.
-3. **Reseñas convertidas en números (MOST!).** BLITZ ya tiene Zigpoll post-compra. Preguntar "¿volverías a comprar?" y "¿te han chuleado la gorra?" y publicarlo como "X% volvería a comprar".
+1. **No apagar lo que vende (MOST!).** Ellos dejan los mismos anuncios meses. En BLITZ el winner1 se apagó por falta de stock (dato de Bayron) y al volver el stock nunca se relanzó el mismo post (ver `POR_QUE_LOS_WINNERS_NO_REVIVEN_20DIC.md`). Regla: un ganador se queda prendido hasta que la data diga que se cansó.
+2. **Drop con tema y nombres (MOST!, UMBRA, RICOHATS).** Ya viene: la playera del 15 ene se llama **"Born to be Blitz"** (Bayron, 20 dic: "representa la nueva era"). Llevar ese nombre a todo: página de drop, anuncios, lista y correo.
+3. **Reseñas convertidas en números (MOST!).** Bayron (20 dic): se deja como está por ahora.
 4. **"SOLD OUT" visible (MOST!).** Dejar en la tienda los modelos agotados marcados, como prueba de que se acaban.
 5. **Página de drop cerrada + correo de acceso anticipado (RICOHATS).** Es el "círculo" del punto #1 del análisis de mercado: la lista entra antes y sin descuento.
 6. **Cultura real (UMBRA).** Artistas de la escena que de verdad la usen, mostrado en la página. Sembrar piezas, no pagar posts.

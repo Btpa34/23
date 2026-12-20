@@ -13,7 +13,7 @@ Etiquetas: **HECHO** · **ESTIMACIÓN** · **FALTA DATO**.
 1. **Casi nunca se relanzó el mismo anuncio.** De todos los "relanzamientos" de BW entre feb y dic, solo 6 usaron el mismo video y el mismo post de un anuncio que ya había vendido. El resto fueron otros cortes, otros posts (sin los comentarios del original) y, desde junio, **copy con precio y oferta** en lugar del copy de producto que ganó.
 2. **Las veces que sí se relanzó igual, el anuncio atrajo igual, pero la cuenta pagaba el doble por cada vista.** El CTR quedó parecido; el CPM pasó de ~$25 a ~$46–56. Con la misma conversión, eso duplica el CPA.
 3. **Se juzgaron con muy poco dinero.** Los relanzamientos exactos gastaron $1,250–1,600 cada uno y se apagaron con 1–2 ventas. El winner1 original, con esa misma regla, también se hubiera apagado: a los 6 días llevaba ~$1,900 y 3 compras (CPA ~$630). Despegó porque lo dejaron gastar.
-4. **El winner1 no se quemó: lo apagaron vendiendo.** En sus últimos 3 días (25–27 feb) hizo 6 compras a ~$500 con frecuencia 1.12. Nunca llegó a fatiga.
+4. **El winner1 no se quemó: se apagó porque se acabó el stock** (dato de Bayron, 20 dic). En sus últimos 3 días (25–27 feb) hizo 6 compras a ~$500 con frecuencia 1.12. Nunca llegó a fatiga.
 5. **Febrero fue un momento que no se repite igual:** BW recién lanzada en preventa, público nuevo, CPM de la cuenta en $27 y ticket promedio en Meta de $1,649.
 
 ---
@@ -82,7 +82,7 @@ CPM mensual de la cuenta:
 - El winner1 original: días 1–3, $392 sin compra; días 4–6, $1,494 y 3 compras. A los 6 días tenía un CPA de ~$630. Escaló porque lo dejaron gastar más de $20,000.
 - Con un CPM al doble, cada venta tarda el doble de dinero en llegar. Con $1,500 no se alcanza a saber si funciona.
 
-### Porqué 4 · El winner1 no estaba quemado cuando lo apagaron (HECHO)
+### Porqué 4 · El winner1 no estaba quemado: se apagó por falta de stock (HECHO, confirmado por Bayron)
 | Días | Gasto | CPM | CTR | Frecuencia | Compras |
 |---|---|---|---|---|---|
 | 4–6 feb | $392 | $11 | 14.1% | 1.28 | 0 |
@@ -95,7 +95,7 @@ CPM mensual de la cuenta:
 | 25–27 feb | $3,015 | $28 | 5.4% | 1.12 | 6 |
 | 28 feb → | $0 | — | — | — | apagado |
 
-El CTR bajó de 14% a ~5% y ahí se quedó estable. La frecuencia nunca pasó de 1.3. Se apagó (la campaña "bw test 1 feb 4") mientras seguía vendiendo a ~$500.
+El CTR bajó de 14% a ~5% y ahí se quedó estable. La frecuencia nunca pasó de 1.3. Se apagó (la campaña "bw test 1 feb 4") mientras seguía vendiendo a ~$500, porque se acabó el stock de la BW. Al regresar el stock, el anuncio ya no se reactivó: se hicieron copias nuevas.
 
 ### Porqué 5 · Febrero tenía novedad (ESTIMACIÓN)
 - **HECHO** En febrero la BW era nueva (link de preventa), el ticket promedio en Meta fue de $1,649 y la cuenta hizo 184 compras.
