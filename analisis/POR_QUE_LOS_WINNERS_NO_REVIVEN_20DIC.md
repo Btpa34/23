@@ -10,11 +10,59 @@ Etiquetas: **HECHO** · **ESTIMACIÓN** · **FALTA DATO**.
 
 ## 1. La respuesta corta
 
-1. **Casi nunca se relanzó el mismo anuncio.** De todos los "relanzamientos" de BW entre feb y dic, solo 6 usaron el mismo video y el mismo post de un anuncio que ya había vendido. El resto fueron otros cortes, otros posts (sin los comentarios del original) y, desde junio, **copy con precio y oferta** en lugar del copy de producto que ganó.
+1. **Casi nunca se relanzó el mismo video.** Revisado video por video (duración y cuadros, no por nombre): de ~40 anuncios BW con nombre de "winner" o "copia", solo 9 usaron de verdad uno de los 3 videos ganadores de febrero, y 7 de esos 9 gastaron menos de $1,600. Muchos "no te puede gustar bw - Copia" eran otros videos. Desde junio, además, el copy traía precio y oferta en lugar del copy de producto que ganó.
 2. **Las veces que sí se relanzó igual, el anuncio atrajo igual, pero la cuenta pagaba el doble por cada vista.** El CTR quedó parecido; el CPM pasó de ~$25 a ~$46–56. Con la misma conversión, eso duplica el CPA.
 3. **Se juzgaron con muy poco dinero.** Los relanzamientos exactos gastaron $1,250–1,600 cada uno y se apagaron con 1–2 ventas. El winner1 original, con esa misma regla, también se hubiera apagado: a los 6 días llevaba ~$1,900 y 3 compras (CPA ~$630). Despegó porque lo dejaron gastar.
 4. **El winner1 no se quemó: se apagó porque se acabó el stock** (dato de Bayron, 20 dic). En sus últimos 3 días (25–27 feb) hizo 6 compras a ~$500 con frecuencia 1.12. Nunca llegó a fatiga.
 5. **Febrero fue un momento que no se repite igual:** BW recién lanzada en preventa, público nuevo, CPM de la cuenta en $27 y ticket promedio en Meta de $1,649.
+
+---
+
+## 1b. Agrupado por video real (revisado 20 dic, a pedido de Bayron)
+
+Método: abrí cada video en Facebook y comparé duración exacta y cuadros a 0.5, 2, 4, 6, 8 y 10 s. Dos subidas distintas del mismo video tienen la misma duración y los mismos cuadros. **HECHO** para los videos abiertos; los anuncios que son posts de IG sin video abierto se agrupan por miniatura (marcado).
+
+### Los 3 videos ganadores de febrero y cada vez que regresaron
+
+**Video A · winner1** (RZR "👱‍♀️: solo es una gorra de batman…" → "la gorra:" en mano, 11.5 s)
+| Fecha | Anuncio | Gasto | Compras | CPA | Copy |
+|---|---|---|---|---|---|
+| 4 feb | winner1 blessed | $21,596 | 43 | $502 | Producto, sin precio |
+| 17 jun | winner 2 mid cpa | $1,252 | 1 | $1,252 | Producto, sin precio |
+| 7 dic | BOSCO AD 41 "VIDEO WINNER" (resubido, mismo video) | $177 | 0 | – | "¿Solo una gorra negra? Mira los detalles…" |
+Antes del 4 feb hubo un corte previo de 12.2 s (2 y 6 feb, $1,459 · 3 compras y $14).
+
+**Video B · la mejor gorra de BW** (gorra en mano en sala, texto "La mejor gorra de Bruce Wayne", 10.0 s)
+| Fecha | Anuncio | Gasto | Compras | CPA | Copy |
+|---|---|---|---|---|---|
+| 8 feb | la mejor gorra de bw | $7,287 | 28 | $260 | Producto, sin precio |
+| 17 jun | winner best cpa | $1,588 | 2 | $794 | Producto, sin precio |
+| 3 oct | BW LA MEJOR GORRA DE BRUCE WAYNE (resubido, mismo video) | $694 | 0 | – | "1 por $1,180 · 2 por $1,630 · 3 por $1,999" |
+| 7 nov | PRE BF la mejor gorra | $420 | 0 | – | **Mismo video pero la segunda mitad se cambió por una placa "$1,830 + gorra de regalo"**; copy "2 por $1,890 · ahorras $990" |
+
+**Video C · "no te puede gustar tanto"** (Camaro con muñeco "solo es una gorra de bruce wayne, no te puede gustar tanto…" → "la gorra:", 10.4 s)
+| Fecha | Anuncio | Gasto | Compras | CPA |
+|---|---|---|---|---|
+| 8–11 feb | no te puede gustar bw (3 anuncios, posts de IG con la misma miniatura) | $13,745 | 31 | $443 |
+| 17 jun | test bw | $5,415 | 10 | **$542** |
+| 28 jun | test bw (copia) | $1,421 | 2 | $711 |
+
+**Lo que dice esto:** la única vez que un video ganador regresó **con presupuesto de verdad** (Video C en junio, $5,415) vendió a $542, cerca de febrero, aun con el CPM al doble. Las otras 6 veces se apagaron con $177–1,588 o regresaron con oferta pegada al video.
+
+### Anuncios que se llamaban "winner"/"copia" pero eran OTRO video
+| Fecha | Nombre en Meta | Qué video era en realidad | Gasto | Compras | CPA |
+|---|---|---|---|---|---|
+| 11–13 feb | no te puede gustar bw - Copia / Copia 2 (6 anuncios) | Otros posts de IG (miniaturas distintas: gorra en mano, chamarra) | $12,549 | 34 | $369 |
+| 26 feb | no te puede gustar bw - Copia (CBO V3) | Video de 39.6 s, distinto | $6,158 | 9 | $684 |
+| 26 feb | no te puede gustar bw - Copia (CBO V3) | "¿Gorra católica o gorra del diablo?" (8.4 s), **es la católica** | $6,169 | 7 | $881 |
+| 1 mar | no te puede gustar bw - Copia | "Por fin volvió la total black…" (7.1 s) | $1,694 | 2 | $847 |
+| 17 jun | test 2 bw | Mismo formato, otra grabación (9.8 s) | $1,581 | 1 | $1,581 |
+| 24–29 jun | bruce wayne / Winner BW 1 | Grabación nueva "La mejor gorra de Batman" entre cajas (11.2 s) | $8,336 | 14 | $595 |
+| 4 sep | la mejor gorra bw 1 | Video nocturno con máscaras, mismo texto (10.1 s) | $429 | 0 | – |
+
+(Los anuncios de febrero 11–13 son posts de IG; se agruparon por miniatura, no se abrió el video. ESTIMACIÓN.)
+
+**Corrección a mi primera versión:** dije que solo 6 veces se usó el mismo post. Por video real son 9 veces (3 videos ganadores), y varios "copia" de febrero 26 y marzo que yo conté como relanzamientos del ganador eran otros videos (uno era de la católica).
 
 ---
 
