@@ -88,6 +88,67 @@ Copy del anuncio (de producto, como los ganadores): diseño, bordado y material,
 
 **Cómo leerlo (de tu plan de Blessed):** campaña propia, broad MX, UTM con `utm_content={{ad.id}}`, ~$300/día y **$1,500–2,000 por anuncio antes de juzgar**. Gana el que deje **CPA real menor a $600 en pedidos pagados de Shopify**. **FALTA DATO:** el costo unitario de Blessed, que define cuánto CPA aguanta.
 
+## Los ads que haríamos: 8 piezas, en este orden
+
+Todo sale de dos fuentes: lo que ya te vendió (HECHO, tu cuenta de toda la vida) y los huecos del research (ESTIMACIÓN). Reglas para todas: **sin precio ni oferta en video ni copy**, copy corto de producto (diseño, bordado, material), **un solo post por anuncio** para que se junten los comentarios reales, campaña propia broad MX con `utm_content={{ad.id}}`, y se juzga con **pedidos pagados en Shopify**, no con Meta.
+
+### Fase 1 · Blessed (133 piezas paradas) · semana 1–2
+
+| # | Ad | Comentario en pantalla (seg. 0–3) | De dónde sale | Estado |
+|---|---|---|---|---|
+| 1 | **Remake control** | "solo es una gorra católica…" | Mejor Blessed de la historia: CPA $488 | HECHO: probado |
+| 2 | **Anti-clon** | "seguro es otra gorra con la virgen de tianguis" | Grupos de FB llenos de "G5", "AA", "espejo" | ESTIMACIÓN |
+| 3 | **Fe como herencia** | "¿una gorra con la virgen? no te la vas a poner" | La Virgen como identidad, no devoción | ESTIMACIÓN |
+| 4 | **El ganador como gancho** | "¿blessed o la de batman?" | BW es tu formato que más vendió; Blessed tiene el stock | ESTIMACIÓN |
+| 5 | **Post original "10 \| BLESSED \| ORIGINAL"** relanzado tal cual, con sus comentarios | (el que ya trae) | CPA $550 en sep; se relanzó en post nuevo y cayó a $1,259 | HECHO: probado |
+
+**Guion de los ads 1–4 (11 s, vertical, música, sin voz):**
+- **0–3 s:** escena de noche (auto o calle, el dúo enmascarado o alguien de espaldas en negro), cámara en mano, luz dura. Texto: el comentario.
+- **3–4 s:** corte seco a la Blessed en mano, de frente. Texto: **"la gorra:"**.
+- **4–6 s:** giro lento: lado y atrás.
+- **6–8 s:** macro del bordado y del interior (cinta, etiqueta). Es "lo que un clon no trae".
+- **8–11 s:** alguien se la pone de noche, plano medio, ajuste de visera. Fin.
+
+En el ad 4 el segundo 3–4 lleva las dos gorras en mano, y se queda con Blessed.
+
+**Cómo se lee:** ~$300/día entre los 5, **$1,500–2,000 por ad antes de juzgar** (los relanzamientos viejos se mataron con ~$1.5k). Gana el que deje **CPA real < $600**; ese escala y los demás se apagan.
+
+### Fase 2 · Bruce Wayne (52 piezas) · en paralelo, presupuesto chico
+
+| # | Ad | Qué es | De dónde sale |
+|---|---|---|---|
+| 6 | **winner1 en su post original** (888430787684215_122120587485130261) | El mismo post con sus comentarios, sin precio en el copy | HECHO: 43 compras, CPA $502. Se apagó por falta de stock, no por cansancio. Nunca se relanzó bien: BOSCO le dio $177 |
+
+### Fase 3 · Tú a cuadro · semana 2
+
+| # | Ad | Guion | De dónde sale |
+|---|---|---|---|
+| 7 | **El fundador contra el clon** | 0–3 s, tú a cámara de noche: "hay más de 4 mil anuncios de gorras en México y casi todos venden lo mismo". 3–6 s: "por eso cada BLITZ tiene una razón". 6–12 s: Blessed en mano, macro, y una frase de por qué existe. Sin precio. | HECHO: tus videos a cuadro con conflicto jalaron (35.8k "una marca de gorras me estafó"); 4,210 ads de gorras en MX. ESTIMACIÓN: como anuncio, sin probar |
+
+### Fase 4 · Born to be Blitz · del 5 al 15 de enero
+
+| # | Ad | Guion | De dónde sale |
+|---|---|---|---|
+| 8 | **La razón de la pieza** | Comentario: "es solo una playera negra…" → "la playera:" → espalda con los rostros ("personas que representan el cambio") → el parche del lobo → "Nothing stays forever". Cierra: "solo 50. el círculo la vio primero." | Tu porqué de la playera + el canal cerrado (ángulo "los de adentro"). ESTIMACIÓN: el universo nuevo aún no tiene una venta |
+
+El círculo cerrado (los 98 que repitieron) ve la playera antes que nadie. Eso es el ángulo E hecho realidad, sin descuento.
+
+### Qué grabar en una sola sesión
+1. Escena de noche de 3–4 s (una sirve para los ads 1–4; mejor 2–3 versiones).
+2. Blessed en mano de frente con luz dura, el giro y el macro del bordado e interior.
+3. Blessed puesta de noche con ajuste de visera.
+4. Blessed y BW juntas en mano.
+5. Tú a cuadro, 12 s, de noche (ad 7).
+6. Para enero: la playera en mano, la espalda, el parche del lobo en macro.
+
+Los textos se ponen en edición, no quemados.
+
+### Lo que no haríamos
+- Precio, 2x1, "últimas piezas" o "+5,000 reseñas": en tu cuenta nunca vendieron y es lo que hacen todos.
+- Relanzar en posts nuevos: pierdes los comentarios que venden.
+- Juzgar un ad con menos de ~$1,500.
+- Nada bélico junto a la Virgen.
+
 ## Conclusión
 
 El hueco no está en otra gorra mejor hecha. Está en lo que el mercado mexicano dejó de dar: una razón para tener la pieza y un lugar para quien ya la tiene. Tus competidores de identidad dicen "cultura", pero pautan como revendedores. Los grandes prestan su identidad a un cantante. Tú tienes algo que ellos no pueden copiar: un formato de objeción que ya probó que convierte la duda del otro en orgullo del que compra. Solo falta llenarlo con la razón de cada pieza.
