@@ -30,4 +30,5 @@ Creado: 17 nov 2026 (America/Mexico_City).
 | Learnings de anuncios (qué vende y qué no) | `contexto/LEARNINGS_ADS.md` |
 | Análisis de ads ganadores de toda la vida (20 dic 2026) | `analisis/ADS_GANADORES_BLITZ_20DIC.md` |
 | Mercado de moda y puntos a atacar (20 dic 2026) | `analisis/MERCADO_MODA_Y_PUNTOS_A_ATACAR_20DIC.md` |
+| Por qué los winners de BW no reviven (20 dic 2026) | `analisis/POR_QUE_LOS_WINNERS_NO_REVIVEN_20DIC.md` |
 | Dropshipping (RITMO, NOIRA, Kasu) | repo `Btpa34/Drop` (no aquí) |
