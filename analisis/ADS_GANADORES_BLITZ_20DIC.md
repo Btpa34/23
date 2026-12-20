@@ -23,7 +23,8 @@ Etiquetas: **HECHO** (sale del dato), **ESTIMACIÓN** (cálculo o lectura mía),
 
 | Concepto | Valor | Tipo |
 |---|---|---|
-| Hoja de KPIs de BLITZ (CPA y ROAS break-even) | — | **FALTA DATO** |
+| Hoja de KPIs de BLITZ actualizada | — | **FALTA DATO** |
+| CPA break-even antes de ads (costo $200 gorra + $180 envío, comisión ~3.5%) | **~$759** con 1 gorra a $1,180 · **~$993** con 2 por $1,630 · ROAS ~1.6 | HECHO de Bayron, 25 sep 2026 (`02_BLITZ_NOW.md`); falta confirmar si sigue vigente |
 | CPA real de equilibrio con la comisión de BOSCO (15%) | **~$820** | ESTIMACIÓN de la evaluación del 21 nov (`deliverables/EVALUACION_AGENCIA_BOSCO_21NOV.md`) |
 | CPA objetivo práctico que se usaba en sep 2026 | **$350–$400** | HECHO del contexto viejo (`03_META_ADS.md`) |
 | AOV real Shopify, pedidos pagados dic 2025–19 dic 2026 | **$1,565** (826 pedidos, $1,292,986) | HECHO |
