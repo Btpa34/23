@@ -27,4 +27,6 @@ Creado: 17 nov 2026 (America/Mexico_City).
 | Qué | Dónde |
 |---|---|
 | Contexto y estado de Blitz | `contexto/` |
+| Learnings de anuncios (qué vende y qué no) | `contexto/LEARNINGS_ADS.md` |
+| Análisis de ads ganadores de toda la vida (20 dic 2026) | `analisis/ADS_GANADORES_BLITZ_20DIC.md` |
 | Dropshipping (RITMO, NOIRA, Kasu) | repo `Btpa34/Drop` (no aquí) |
