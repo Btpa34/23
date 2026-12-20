@@ -33,4 +33,5 @@ Creado: 17 nov 2026 (America/Mexico_City).
 | Por qué los winners de BW no reviven (20 dic 2026) | `analisis/POR_QUE_LOS_WINNERS_NO_REVIVEN_20DIC.md` |
 | Marcas de referencia UMBRA, MOST! CAPPELLI, RICOHATS (20 dic 2026) | `analisis/MARCAS_REFERENCIA_UMBRA_MOST_RICO_20DIC.md` |
 | Blessed: existencias, ventas y qué grabar (20 dic 2026) | `analisis/BLESSED_PLAN_20DIC.md` |
+| Cliente BLITZ, ángulos de diferenciación y remake Blessed (20 dic 2026) | `analisis/CLIENTE_BLITZ_Y_DIFERENCIACION_20DIC.md` |
 | Dropshipping (RITMO, NOIRA, Kasu) | repo `Btpa34/Drop` (no aquí) |
