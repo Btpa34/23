@@ -13,4 +13,4 @@ Agregar arriba lo nuevo; no borrar lo viejo. Fuente de cada punto entre parénte
 - 89% de los pedidos pagados son de clientes nuevos (Shopify, dic 2025–dic 2026).
 - 26% del gasto de por vida ($107.8k) fue a anuncios sin venta; $73k de eso en campañas de ventas.
 - Medición: poner siempre `utm_content={{ad.name}}` o el id; no reutilizar una UTM fija en varios anuncios (pasó con `comentario_tiktok_cf`).
-- Break-even (hoja KPIs): CPA $953.60 / ROAS 1.59; objetivo 25% utilidad CPA $573.60 / ROAS 2.65; con comisión BOSCO ~$820.
+- Break-even: FALTA DATO (la hoja "Copia de KPI's" NO es de BLITZ, confirmó Bayron 20 dic). Referencia provisional: equilibrio con comisión BOSCO ~$820; objetivo viejo $350–$400.

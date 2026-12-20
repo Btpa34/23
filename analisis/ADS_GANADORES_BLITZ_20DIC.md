@@ -1,6 +1,6 @@
 # BLITZ · Ads ganadores de toda la vida (corte 19 dic 2026)
 
-Hecho el 19–20 dic 2026 (hora CDMX). Fuentes: Meta Ads cuenta **Blitz Hats 1428821305242099** (solo BLITZ; KASU/NOIRA/RITMO fuera), admin de Shopify **BLITZHATS** (tienda 789dcc-f2), hoja "KPI's – Conoce tus números", research en `contexto/` y el banco de contexto de Bayron. Nada se tocó en Meta ni en Shopify.
+Hecho el 19–20 dic 2026 (hora CDMX). Fuentes: Meta Ads cuenta **Blitz Hats 1428821305242099** (solo BLITZ; KASU/NOIRA/RITMO fuera), admin de Shopify **BLITZHATS** (tienda 789dcc-f2) research en `contexto/` y el banco de contexto de Bayron. Nada se tocó en Meta ni en Shopify.
 
 Etiquetas: **HECHO** (sale del dato), **ESTIMACIÓN** (cálculo o lectura mía), **FALTA DATO** (no se pudo leer).
 
@@ -19,15 +19,16 @@ Etiquetas: **HECHO** (sale del dato), **ESTIMACIÓN** (cálculo o lectura mía),
 
 ## 1. Números de referencia (break-even)
 
+**Corrección 20 dic (Bayron):** la hoja "Copia de KPI's – Conoce tus números" **no es de BLITZ**. Se quitó.
+
 | Concepto | Valor | Tipo |
 |---|---|---|
-| CPA break-even (hoja KPIs) | **$953.60** | HECHO de la hoja · ESTIMACIÓN que es la de BLITZ: la hoja se llama "Copia de KPI's – Conoce tus números", sin marca; AOV 76 USD ($1,520) y costo 23 USD ($460 con envío) cuadran con BLITZ |
-| ROAS break-even (hoja) | **1.59** | igual que arriba |
-| CPA objetivo con 25% de utilidad (hoja) | **$573.60** / ROAS 2.65 | igual que arriba |
-| CPA break-even con la comisión de BOSCO (15%) | **~$820** | ESTIMACIÓN del 21 nov (memoria del proyecto) |
+| Hoja de KPIs de BLITZ (CPA y ROAS break-even) | — | **FALTA DATO** |
+| CPA real de equilibrio con la comisión de BOSCO (15%) | **~$820** | ESTIMACIÓN de la evaluación del 21 nov (`deliverables/EVALUACION_AGENCIA_BOSCO_21NOV.md`) |
+| CPA objetivo práctico que se usaba en sep 2026 | **$350–$400** | HECHO del contexto viejo (`03_META_ADS.md`) |
 | AOV real Shopify, pedidos pagados dic 2025–19 dic 2026 | **$1,565** (826 pedidos, $1,292,986) | HECHO |
 
-Uso abajo: **verde** = CPA ≤ $574 · **amarillo** = $574–$954 · **rojo** = > $954.
+Uso abajo, mientras llega la hoja: **verde** = CPA ≤ $400 · **amarillo** = $400–$820 · **rojo** = > $820. Es una regla provisional, no un break-even calculado.
 
 ---
 
@@ -77,8 +78,8 @@ Uso abajo: **verde** = CPA ≤ $574 · **amarillo** = $574–$954 · **rojo** = 
 | la mejor total black | 2026-03-01 | off | $8,361 | 8 | $1,045 | 1.29 | 9.69% | $23 | $0.24 | 37% | 4s | 93 | 71 | 3 / 4 |
 
 Lectura rápida (ESTIMACIÓN):
-- **Verdes con volumen** (lo que de verdad vale): `la mejor gorra de bw` (28, CPA $260), `2x1 capo ambas` estático (15, $255), las copias de `no te puede gustar bw` en ABO feb (14 a $386; 9 a $287; 7 a $298), `Nuevo anuncio de Ventas` CBO UGC abril (10, $377), `catalogo imagen` remarketing (12, $437), **AD 11 estático Bruce Wayne V2** (12, $374, el único vivo).
-- **Volumen pero en amarillo:** `winner1` (43, $502) es verde contra el objetivo de $574 pero con poco margen; **AD 01 Lifestyle** (22, $614) y **AD 10 Batman** (20, $642) de BOSCO están arriba del objetivo y abajo del break-even.
+- **Verdes con volumen** (CPA ≤ $400, lo que de verdad vale): `la mejor gorra de bw` (28, CPA $260), `2x1 capo ambas` estático (15, $255), las copias de `no te puede gustar bw` en ABO feb (14 a $386; 9 a $287; 7 a $298), `Nuevo anuncio de Ventas` CBO UGC abril (10, $377), `catalogo imagen` remarketing (12, $437), **AD 11 estático Bruce Wayne V2** (12, $374, el único vivo).
+- **Volumen pero en amarillo:** `winner1` (43, $502), **AD 01 Lifestyle** (22, $614) y **AD 10 Batman** (20, $642) de BOSCO: arriba del objetivo viejo de $400 y abajo del equilibrio de ~$820.
 - **Rojo:** `la mejor total black` (8, $1,045): mismo formato que `la mejor gorra de bw` pero con la Blessed/católica. Es la prueba más limpia de que **el producto pesa**: mismo formato, otra gorra, el CPA se cuadruplica.
 - Ojo con ROAS inflados por pedidos grandes: `no te puede gustar bw – Copia 2` (ROAS 16.8) en Shopify solo aparece en 1 pedido.
 
@@ -197,7 +198,7 @@ ESTIMACIÓN: los anuncios de video (`winner1`, Batman, Lifestyle) **abren** la c
 
 ## 6. Tres conceptos para replicar lo que vende
 
-Reglas: 1 variable por test (método Javi), el resto idéntico. Pauta ABO, 1 conjunto = 1 anuncio, $250/día, broad MX. Cortar si llega a **$575 sin pago iniciado** o a **$950 sin compra**; graduar con **2–3 compras a CPA ≤ $574**. Producción con celular de Bayron ($0); si se usa b-roll IA por APIMart, ~$3.25 USD (~$60 MXN) por clip de 15 s.
+Reglas: 1 variable por test (método Javi), el resto idéntico. Pauta ABO, 1 conjunto = 1 anuncio, $250/día, broad MX. Cortar si llega a **$400 sin pago iniciado** o a **$820 sin compra**; graduar con **2–3 compras a CPA ≤ $400**. Producción con celular de Bayron ($0); si se usa b-roll IA por APIMart, ~$3.25 USD (~$60 MXN) por clip de 15 s.
 
 ### Test 1 (primero) · "Comentario + la gorra:" 2.0, variable = **el texto del gancho**
 - **Qué es:** la estructura exacta de `winner1`: 0–3 s escena aspiracional con la BW puesta (carro, RZR, calle de noche), texto de comentario arriba; 4 s corte a **"la gorra:"** en mano con buena luz: frente, atrás, interior, pedrería brillando. Música, sin voz, 10–11 s. Producto: Bruce Wayne. Copy corto de marca, sin oferta.
